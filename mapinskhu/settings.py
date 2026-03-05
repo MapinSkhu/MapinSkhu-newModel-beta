@@ -59,11 +59,15 @@ INSTALLED_APPS = [
     'classApp.apps.ClassappConfig',
     'feedbackApp.apps.FeedbackappConfig',
     'baseApp.apps.BaseappConfig',
+    'corsheaders',
+    'rest_framework',
+    'drf_spectacular',
 ]
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
+    'corsheaders.middleware.CorsMiddleware', # 반드시 CommonMiddleware보다 위에 위치
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
     'django.contrib.auth.middleware.AuthenticationMiddleware',
@@ -161,3 +165,25 @@ MEDIA_URL = '/media/'
 # https://docs.djangoproject.com/en/4.1/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# CORS 설정
+CORS_ALLOWED_ORIGINS = [
+    # 개발 중에는 localhost:3000에서 오는 요청을 허용 
+    "http://localhost:3000",      # React/Next.js 기본 포트
+    "http://127.0.0.1:3000",
+    "https://mapinskhu.com",      # 실제 배포 도메인
+    "https://www.mapinskhu.com",
+]
+
+# DRF 설정에 spectacular를 기본 스키마로 등록합니다.
+REST_FRAMEWORK = {
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
+}
+
+# 문서의 제목과 설명을 설정합니다.
+SPECTACULAR_SETTINGS = {
+    'TITLE': '맵인스쿠 API',
+    'DESCRIPTION': '강의실 목록, 상세 정보 및 피드백 기능을 제공하는 API 문서입니다.',
+    'VERSION': '1.0.0',
+    'SERVE_INCLUDE_SCHEMA': False,
+}

@@ -17,30 +17,20 @@ from django.contrib import admin
 from django.urls import path
 from django.conf import settings 
 from django.conf.urls.static import static
-import classApp.views, feedbackApp.views, baseApp.views
+import classApp.views, feedbackApp.views
+from drf_spectacular.views import SpectacularAPIView, SpectacularRedocView, SpectacularSwaggerView
 
 urlpatterns = [
     path('skhu21it4/', admin.site.urls),
 
-    path('', baseApp.views.index, name='index'),
-    path('introduce/', baseApp.views.introduce, name='introduce'),
-    path('search/', baseApp.views.search, name = 'search'),
-    
-    path('dormitory/', classApp.views.dormitory, name='dormitory'),
-    path('gdin_gwan/', classApp.views.gdin_gwan, name='gdin_gwan'),
-    path('im_gwan/', classApp.views.im_gwan, name='im_gwan'),
-    path('jg_gwan/', classApp.views.jg_gwan, name='jg_gwan'),
-    path('library/', classApp.views.library, name='library'),
-    path('mgell_gwan/', classApp.views.mgell_gwan, name='mgell_gwan'),
-    path('nn_gwan/', classApp.views.nn_gwan, name='nn_gwan'),
-    path('pb_hall/', classApp.views.pb_hall, name='pb_hall'),
-    path('sbdr_school/', classApp.views.sbdr_school, name='sbdr_school'),
-    path('scn_gwan/', classApp.views.scn_gwan, name='scn_gwan'),
-    path('sy_gwan/', classApp.views.sy_gwan, name='sy_gwan'),
-    path('wd_gwan/', classApp.views.wd_gwan, name='wd_gwan'),
-    path('classroom/<str:room>/', classApp.views.classroom, name='classroom'),
+    # 1. API 스키마 파일 (YAML/JSON) 생성
+    path('api/schema/', SpectacularAPIView.as_view(), name='schema'),
+    # 2. Swagger UI (가장 많이 쓰는 인터페이스)
+    path('api/schema/swagger-ui/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),
+    # 3. Redoc (또 다른 깔끔한 문서 스타일 - 선택 사항)
+    # path('api/schema/redoc/', SpectacularRedocView.as_view(url_name='schema'), name='redoc'),
 
-    path('feedback/', feedbackApp.views.feedback, name='feedback'),
-    path('feedback_cp/', feedbackApp.views.feedback_cp, name='feedback_cp'),
-
+    path('api/classroom/', classApp.views.ClassroomListView.as_view(), name='classroom'),
+    path('api/classroom/<int:room_id>/', classApp.views.RoomDetailView.as_view(), name='room-detail'),
+    path('api/feedback/', feedbackApp.views.FeedbackCreateView.as_view(), name='feedback-create'),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

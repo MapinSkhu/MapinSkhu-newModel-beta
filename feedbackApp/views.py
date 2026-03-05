@@ -1,18 +1,8 @@
-from django.shortcuts import render, redirect
+from rest_framework.generics import CreateAPIView
 from .models import Feedback
-from .forms import FeedbackForm
+from .serializers import FeedbackSerializer
 
-
-def feedback(request):
-    if request.method == 'POST':
-        form = FeedbackForm(request.POST)
-        if form.is_valid():
-            form.save()
-            return redirect('feedback_cp')
-        return redirect('feedback')
-    else:
-        form = FeedbackForm()
-        return render(request, 'feedback.html', {'feedback_form':form})
-
-def feedback_cp(request):
-    return render(request, 'feedback_cp.html')
+# 데이터를 생성(Create)만 하는 전용 뷰를 사용하면 코드가 매우 짧아집니다.
+class FeedbackCreateView(CreateAPIView):
+    queryset = Feedback.objects.all()
+    serializer_class = FeedbackSerializer

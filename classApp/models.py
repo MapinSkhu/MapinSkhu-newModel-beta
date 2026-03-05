@@ -18,10 +18,6 @@ class Classes(models.Model):
     start = models.TimeField(max_length=10, null=True) # 시작시간
     end = models.TimeField(max_length=10, null=True) # 끝시간
 
-# --> 이후 개발 
-    # start2 = models.TimeField(max_length=10, null=True) # 둘째시작시간
-    # end2 = models.TimeField(max_length=10, null=True) # 둘째끝시간
-
     kwan_name = models.CharField(max_length=50, null=True) # 강의관명
 
     def __str__(self):
@@ -44,5 +40,24 @@ class Room(models.Model):
     ) 
     room_image = models.ImageField(upload_to='images/room', null=True, blank=True)
     room_type = models.CharField(max_length=100, null = True, blank=True)
+
+    chair = models.SmallIntegerField(
+        default=0,
+        null=True,
+        blank=True,
+        validators=[
+            MinValueValidator(0), MaxValueValidator(1000)
+            ]
+    )
+    power = models.SmallIntegerField(
+        default=0,
+        null=True,
+        blank=True,
+        validators=[
+            MinValueValidator(1), MaxValueValidator(1000)
+            ]
+    )
+
+
     def __str__(self):
         return f'{self.room, self.room_type}'

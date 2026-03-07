@@ -1,0 +1,578 @@
+{
+  "classroom_list": [
+    {
+      "id": 1,
+      "floor": 1,
+      "classroom_number": "1107(회의실)",
+      "is_available": true,
+      "image_url": "/media/images/room/1107%ED%9A%8C%EC%9D%98%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 2,
+      "floor": 4,
+      "classroom_number": "1406(세미나실)",
+      "is_available": true,
+      "image_url": "/media/images/room/1406%EC%84%B8%EB%AF%B8%EB%82%98%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 3,
+      "floor": 4,
+      "classroom_number": "1407(세미나실)",
+      "is_available": true,
+      "image_url": "/media/images/room/1407%EC%84%B8%EB%AF%B8%EB%82%98%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 4,
+      "floor": 4,
+      "classroom_number": "1410(대학원 휴게실)",
+      "is_available": true,
+      "image_url": "/media/images/room/1410%EB%8C%80%ED%95%99%EC%9B%90_%ED%9C%B4%EA%B2%8C%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 5,
+      "floor": 5,
+      "classroom_number": "1501",
+      "is_available": true,
+      "image_url": "/media/images/room/1501_imagewait.png"
+    },
+    {
+      "id": 6,
+      "floor": 5,
+      "classroom_number": "1502",
+      "is_available": true,
+      "image_url": "/media/images/room/1502_1502.jpg"
+    },
+    {
+      "id": 7,
+      "floor": 5,
+      "classroom_number": "1503",
+      "is_available": true,
+      "image_url": "/media/images/room/1503_1503.jpg"
+    },
+    {
+      "id": 8,
+      "floor": 5,
+      "classroom_number": "1504",
+      "is_available": true,
+      "image_url": "/media/images/room/1504_1504.jpg"
+    },
+    {
+      "id": 9,
+      "floor": 5,
+      "classroom_number": "1505",
+      "is_available": true,
+      "image_url": "/media/images/room/1505_1505.jpg"
+    },
+    {
+      "id": 10,
+      "floor": 5,
+      "classroom_number": "1506",
+      "is_available": true,
+      "image_url": "/media/images/room/1506_1506.jpg"
+    },
+    {
+      "id": 11,
+      "floor": 5,
+      "classroom_number": "1507",
+      "is_available": true,
+      "image_url": "/media/images/room/1507_imagewait.png"
+    },
+    {
+      "id": 12,
+      "floor": 5,
+      "classroom_number": "1508",
+      "is_available": true,
+      "image_url": "/media/images/room/1508_imagewait.png"
+    },
+    {
+      "id": 13,
+      "floor": 1,
+      "classroom_number": "3103(음악실습실)",
+      "is_available": true,
+      "image_url": "/media/images/room/3103%EC%9D%8C%EC%95%85%EC%8B%A4%EC%8A%B5%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 14,
+      "floor": 3,
+      "classroom_number": "3301",
+      "is_available": true,
+      "image_url": "/media/images/room/3301_3301.jpg"
+    },
+    {
+      "id": 15,
+      "floor": 3,
+      "classroom_number": "3302(컴퓨터실습실)",
+      "is_available": true,
+      "image_url": "/media/images/room/3302%EC%BB%B4%ED%93%A8%ED%84%B0%EC%8B%A4%EC%8A%B5%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 16,
+      "floor": 4,
+      "classroom_number": "3401",
+      "is_available": true,
+      "image_url": "/media/images/room/3401_3401.jpg"
+    },
+    {
+      "id": 17,
+      "floor": 4,
+      "classroom_number": "3402",
+      "is_available": true,
+      "image_url": "/media/images/room/3402_3402.jpg"
+    },
+    {
+      "id": 18,
+      "floor": 5,
+      "classroom_number": "3501",
+      "is_available": true,
+      "image_url": "/media/images/room/3501_3501.jpg"
+    },
+    {
+      "id": 19,
+      "floor": 5,
+      "classroom_number": "3502",
+      "is_available": true,
+      "image_url": "/media/images/room/3502_3502.jpg"
+    },
+    {
+      "id": 20,
+      "floor": 1,
+      "classroom_number": "6104(미디어센터)",
+      "is_available": true,
+      "image_url": "/media/images/room/6104%EB%AF%B8%EB%94%94%EC%96%B4%EC%84%BC%ED%84%B0_imagewait.png"
+    },
+    {
+      "id": 21,
+      "floor": 1,
+      "classroom_number": "6106",
+      "is_available": true,
+      "image_url": "/media/images/room/6106_imagewait.png"
+    },
+    {
+      "id": 22,
+      "floor": 1,
+      "classroom_number": "6109",
+      "is_available": true,
+      "image_url": "/media/images/room/6109_6109.jpg"
+    },
+    {
+      "id": 23,
+      "floor": 1,
+      "classroom_number": "6109P",
+      "is_available": true,
+      "image_url": "/media/images/room/6109P_imagewait.png"
+    },
+    {
+      "id": 24,
+      "floor": 1,
+      "classroom_number": "6110(시청각실)",
+      "is_available": true,
+      "image_url": "/media/images/room/6110%EC%8B%9C%EC%B2%AD%EA%B0%81%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 25,
+      "floor": 2,
+      "classroom_number": "6201",
+      "is_available": true,
+      "image_url": "/media/images/room/6201_6201.png"
+    },
+    {
+      "id": 26,
+      "floor": 2,
+      "classroom_number": "6202",
+      "is_available": true,
+      "image_url": "/media/images/room/6202_6202.png"
+    },
+    {
+      "id": 27,
+      "floor": 2,
+      "classroom_number": "6206",
+      "is_available": true,
+      "image_url": "/media/images/room/6206_6206.png"
+    },
+    {
+      "id": 28,
+      "floor": 2,
+      "classroom_number": "6206P",
+      "is_available": true,
+      "image_url": "/media/images/room/6206P_imagewait.png"
+    },
+    {
+      "id": 29,
+      "floor": 4,
+      "classroom_number": "6402",
+      "is_available": true,
+      "image_url": "/media/images/room/6402_6402.png"
+    },
+    {
+      "id": 30,
+      "floor": 4,
+      "classroom_number": "6402P",
+      "is_available": true,
+      "image_url": "/media/images/room/6402P_imagewait.png"
+    },
+    {
+      "id": 31,
+      "floor": 4,
+      "classroom_number": "6403",
+      "is_available": true,
+      "image_url": "/media/images/room/6403_6403.png"
+    },
+    {
+      "id": 32,
+      "floor": 4,
+      "classroom_number": "6404",
+      "is_available": true,
+      "image_url": "/media/images/room/6404_6404.png"
+    },
+    {
+      "id": 33,
+      "floor": 4,
+      "classroom_number": "6405",
+      "is_available": true,
+      "image_url": "/media/images/room/6405_6405.png"
+    },
+    {
+      "id": 34,
+      "floor": 4,
+      "classroom_number": "6406",
+      "is_available": true,
+      "image_url": "/media/images/room/6406_6406.png"
+    },
+    {
+      "id": 35,
+      "floor": 4,
+      "classroom_number": "6407",
+      "is_available": true,
+      "image_url": "/media/images/room/6407_imagewait.png"
+    },
+    {
+      "id": 36,
+      "floor": 5,
+      "classroom_number": "6500(대강당)",
+      "is_available": true,
+      "image_url": "/media/images/room/6500%EB%8C%80%EA%B0%95%EB%8B%B9_imagewait.png"
+    },
+    {
+      "id": 37,
+      "floor": 1,
+      "classroom_number": "7104",
+      "is_available": true,
+      "image_url": "/media/images/room/7104_7104.jpg"
+    },
+    {
+      "id": 38,
+      "floor": 1,
+      "classroom_number": "7105(Job 카페)",
+      "is_available": true,
+      "image_url": "/media/images/room/7105Job_%EC%B9%B4%ED%8E%98_imagewait.png"
+    },
+    {
+      "id": 39,
+      "floor": 1,
+      "classroom_number": "7106(언론매체실)",
+      "is_available": true,
+      "image_url": "/media/images/room/7106%EC%96%B8%EB%A1%A0%EB%A7%A4%EC%B2%B4%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 40,
+      "floor": 1,
+      "classroom_number": "7107",
+      "is_available": true,
+      "image_url": "/media/images/room/7107_imagewait.png"
+    },
+    {
+      "id": 41,
+      "floor": 1,
+      "classroom_number": "7109",
+      "is_available": true,
+      "image_url": "/media/images/room/7109_imagewait.png"
+    },
+    {
+      "id": 42,
+      "floor": 2,
+      "classroom_number": "7201",
+      "is_available": true,
+      "image_url": "/media/images/room/7201_imagewait.png"
+    },
+    {
+      "id": 43,
+      "floor": 2,
+      "classroom_number": "7202",
+      "is_available": true,
+      "image_url": "/media/images/room/7202_7202.jpg"
+    },
+    {
+      "id": 44,
+      "floor": 2,
+      "classroom_number": "7204",
+      "is_available": true,
+      "image_url": "/media/images/room/7204_7204.jpg"
+    },
+    {
+      "id": 45,
+      "floor": 2,
+      "classroom_number": "7205",
+      "is_available": true,
+      "image_url": "/media/images/room/7205_7205.jpg"
+    },
+    {
+      "id": 46,
+      "floor": 2,
+      "classroom_number": "7206",
+      "is_available": true,
+      "image_url": "/media/images/room/7206_7206.jpg"
+    },
+    {
+      "id": 47,
+      "floor": 2,
+      "classroom_number": "7207",
+      "is_available": true,
+      "image_url": "/media/images/room/7207_7207.jpg"
+    },
+    {
+      "id": 48,
+      "floor": 2,
+      "classroom_number": "7208",
+      "is_available": true,
+      "image_url": "/media/images/room/7208_7208.jpg"
+    },
+    {
+      "id": 49,
+      "floor": 3,
+      "classroom_number": "7301",
+      "is_available": true,
+      "image_url": "/media/images/room/7301_7301.jpg"
+    },
+    {
+      "id": 50,
+      "floor": 3,
+      "classroom_number": "7302",
+      "is_available": true,
+      "image_url": "/media/images/room/7302_7302.jpg"
+    },
+    {
+      "id": 51,
+      "floor": 3,
+      "classroom_number": "7303",
+      "is_available": true,
+      "image_url": "/media/images/room/7303_7303.jpg"
+    },
+    {
+      "id": 52,
+      "floor": 3,
+      "classroom_number": "7304",
+      "is_available": true,
+      "image_url": "/media/images/room/7304_7304.jpg"
+    },
+    {
+      "id": 53,
+      "floor": 3,
+      "classroom_number": "7305",
+      "is_available": true,
+      "image_url": "/media/images/room/7305_7305.jpg"
+    },
+    {
+      "id": 54,
+      "floor": 3,
+      "classroom_number": "7306",
+      "is_available": true,
+      "image_url": "/media/images/room/7306_7306.jpg"
+    },
+    {
+      "id": 55,
+      "floor": 3,
+      "classroom_number": "7307",
+      "is_available": true,
+      "image_url": "/media/images/room/7307_7307.jpg"
+    },
+    {
+      "id": 56,
+      "floor": 3,
+      "classroom_number": "7308",
+      "is_available": true,
+      "image_url": "/media/images/room/7308_7308.jpg"
+    },
+    {
+      "id": 57,
+      "floor": 3,
+      "classroom_number": "7309",
+      "is_available": true,
+      "image_url": "/media/images/room/7309_7309.jpg"
+    },
+    {
+      "id": 58,
+      "floor": 4,
+      "classroom_number": "7417",
+      "is_available": true,
+      "image_url": "/media/images/room/7417_7417.jpg"
+    },
+    {
+      "id": 59,
+      "floor": 5,
+      "classroom_number": "7506",
+      "is_available": true,
+      "image_url": "/media/images/room/7506_imagewait.png"
+    },
+    {
+      "id": 60,
+      "floor": 6,
+      "classroom_number": "7616",
+      "is_available": true,
+      "image_url": "/media/images/room/7616_imagewait.png"
+    },
+    {
+      "id": 61,
+      "floor": 7,
+      "classroom_number": "7706",
+      "is_available": true,
+      "image_url": "/media/images/room/7706_imagewait.png"
+    },
+    {
+      "id": 62,
+      "floor": 1,
+      "classroom_number": "9101(피츠버그홀)",
+      "is_available": true,
+      "image_url": "/media/images/room/9101%ED%94%BC%EC%B8%A0%EB%B2%84%EA%B7%B8%ED%99%80_imagewait.png"
+    },
+    {
+      "id": 63,
+      "floor": 3,
+      "classroom_number": "9301",
+      "is_available": true,
+      "image_url": "/media/images/room/9301_imagewait.png"
+    },
+    {
+      "id": 64,
+      "floor": 9,
+      "classroom_number": "9990",
+      "is_available": true,
+      "image_url": "/media/images/room/9990_imagewait.png"
+    },
+    {
+      "id": 65,
+      "floor": 3,
+      "classroom_number": "5C301",
+      "is_available": true,
+      "image_url": "/media/images/room/5C301_5C301.jpg"
+    },
+    {
+      "id": 66,
+      "floor": 1,
+      "classroom_number": "B1005(컴퓨터실습실)",
+      "is_available": true,
+      "image_url": "/media/images/room/B1005%EC%BB%B4%ED%93%A8%ED%84%B0%EC%8B%A4%EC%8A%B5%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 67,
+      "floor": 2,
+      "classroom_number": "B2101(세미나2)",
+      "is_available": true,
+      "image_url": "/media/images/room/B2101%EC%84%B8%EB%AF%B8%EB%82%982_imagewait.png"
+    },
+    {
+      "id": 68,
+      "floor": 2,
+      "classroom_number": "B2102(세미나1)",
+      "is_available": true,
+      "image_url": "/media/images/room/B2102%EC%84%B8%EB%AF%B8%EB%82%981_imagewait.png"
+    },
+    {
+      "id": 69,
+      "floor": 2,
+      "classroom_number": "B2401(한국어학당)",
+      "is_available": true,
+      "image_url": "/media/images/room/B2401%ED%95%9C%EA%B5%AD%EC%96%B4%ED%95%99%EB%8B%B9_imagewait.png"
+    },
+    {
+      "id": 70,
+      "floor": 2,
+      "classroom_number": "M201(대학원강의실)",
+      "is_available": true,
+      "image_url": "/media/images/room/M201%EB%8C%80%ED%95%99%EC%9B%90%EA%B0%95%EC%9D%98%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 71,
+      "floor": 2,
+      "classroom_number": "M202(대학원강의실)",
+      "is_available": true,
+      "image_url": "/media/images/room/M202%EB%8C%80%ED%95%99%EC%9B%90%EA%B0%95%EC%9D%98%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 72,
+      "floor": 2,
+      "classroom_number": "M203(대학원강의실)",
+      "is_available": true,
+      "image_url": "/media/images/room/M203%EB%8C%80%ED%95%99%EC%9B%90%EA%B0%95%EC%9D%98%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 73,
+      "floor": 2,
+      "classroom_number": "M204",
+      "is_available": true,
+      "image_url": "/media/images/room/M204_imagewait.png"
+    },
+    {
+      "id": 74,
+      "floor": 2,
+      "classroom_number": "M205",
+      "is_available": true,
+      "image_url": "/media/images/room/M205_M205.jpg"
+    },
+    {
+      "id": 75,
+      "floor": 3,
+      "classroom_number": "M301",
+      "is_available": true,
+      "image_url": "/media/images/room/M301_M301.jpg"
+    },
+    {
+      "id": 76,
+      "floor": 4,
+      "classroom_number": "M401(컴퓨터강의실)",
+      "is_available": true,
+      "image_url": "/media/images/room/M401%EC%BB%B4%ED%93%A8%ED%84%B0%EA%B0%95%EC%9D%98%EC%8B%A4_imagewait.png"
+    },
+    {
+      "id": 77,
+      "floor": 4,
+      "classroom_number": "M402",
+      "is_available": true,
+      "image_url": "/media/images/room/M402_M402.jpg"
+    },
+    {
+      "id": 78,
+      "floor": 4,
+      "classroom_number": "M403",
+      "is_available": true,
+      "image_url": "/media/images/room/M403_M403.jpg"
+    },
+    {
+      "id": 79,
+      "floor": 4,
+      "classroom_number": "M404",
+      "is_available": true,
+      "image_url": "/media/images/room/M404_M404.jpg"
+    },
+    {
+      "id": 80,
+      "floor": 4,
+      "classroom_number": "M406",
+      "is_available": true,
+      "image_url": "/media/images/room/M406_M406.jpg"
+    },
+    {
+      "id": 81,
+      "floor": 4,
+      "classroom_number": "M407",
+      "is_available": true,
+      "image_url": "/media/images/room/M407_M407.jpg"
+    },
+    {
+      "id": 82,
+      "floor": 1,
+      "classroom_number": "T1001",
+      "is_available": true,
+      "image_url": "/media/images/room/T1001_imagewait.png"
+    }
+  ]
+}

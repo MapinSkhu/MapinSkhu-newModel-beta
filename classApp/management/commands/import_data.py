@@ -7,7 +7,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **kwargs):
         # 1. Kwan 데이터 입력 (건물/관 정보)
-        with open('./csv/all_kwan.csv', 'r', encoding='utf-8') as f:
+        with open('./static/csv/all_kwan.csv', 'r', encoding='utf-8') as f:
             reader = csv.DictReader(f)
             for row in reader:
                 Kwan.objects.update_or_create(
@@ -17,7 +17,7 @@ class Command(BaseCommand):
         self.stdout.write(self.style.SUCCESS('Kwan 데이터 입력 완료'))
 
         # 2. Room 데이터 입력
-        with open('./csv/all_rooms.csv', 'r', encoding='utf-8') as f:
+        with open('./static/csv/all_rooms.csv', 'r', encoding='utf-8') as f:
             reader = csv.DictReader(f)
             for row in reader:
                 clean_row = {k.strip(): v for k, v in row.items()}
@@ -42,7 +42,7 @@ class Command(BaseCommand):
         self.stdout.write(self.style.SUCCESS('Room 데이터 입력 완료'))
 
         # 3. Classes 데이터 입력 (문자열로 직접 저장)
-        with open('./csv/csv26_1.csv', 'r', encoding='utf-8-sig') as f:
+        with open('./static/csv/csv26_1.csv', 'r', encoding='utf-8-sig') as f:
             reader = csv.DictReader(f)
             
             # [중요] 헤더(컬럼명) 자체를 깨끗하게 정리합니다.
